@@ -5,6 +5,7 @@ Welcome to the AWS-Boto3 wiki!
 
 
 Terminology
+
 AWS IAM: identity and access management 
 AWS SNS: simple notification service 
 AWS Comprehend: a natural language processing (NLP) service from Amazon Web Services that analyzes written text to extract insights like language, entities (people, places, brands), key phrases, and sentiment (positive, negative, or neutral) without requiring manual programming.
