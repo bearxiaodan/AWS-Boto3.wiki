@@ -1,5 +1,7 @@
 Welcome to the AWS-Boto3 wiki!
 
+First, what is AWS-Boto3?
+
 <img width="439" height="386" alt="image" src="https://github.com/user-attachments/assets/9aff2df5-ddda-4c67-8d7c-f33454571575" />
 
 
