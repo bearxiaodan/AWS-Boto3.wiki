@@ -22,3 +22,10 @@ AWS Rekognition: a cloud-based service offered by Amazon Web Services (AWS) that
 * Desktop folders
 * Website storage
 * Generate logs 
+
+**Create boto3 client**
+import boto3
+s3=boto3.client('s3', region_name=REGION_NAME,
+                     aws_access_key_id=AWS_KEY_ID,
+                     aws_secret_access_key=AWS_SECRET)
+bucket=s3.create_bucket(Bucket=Bucket_Name)
